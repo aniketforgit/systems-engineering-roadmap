@@ -1,4 +1,4 @@
-# Books - Embedded Firmware
+# Books - Embedded
 
 Record what each book is genuinely useful for, and which topics it supports. A title alone is not useful later.
 

@@ -2,21 +2,45 @@
 
 ## Objective
 
-Gain comprehensive competence in communication protocols as part of the Embedded Firmware engineering track.
+Implement robust protocol handling with correct framing, timing, error detection and recovery, and be able to diagnose bus failures with real tools.
 
 ---
 
 ## Topics
 
-- UART framing and errors
-- SPI transactions and timing
-- I2C addressing, arbitration, clock stretching and bus recovery
+### Wired Protocols
+
+- UART framing, baud rate and errors
+- SPI transactions, modes and timing
+- I2C addressing and transactions
+- I2C arbitration and clock stretching
+- I2C bus recovery
 - I3C fundamentals
-- CAN arbitration, frames, errors and CAN FD
-- BLE architecture, protocol layers, advertising, scanning and connections
+
+### CAN
+
+- CAN frame format
+- Arbitration
+- Error states and bus-off handling
+- Filtering
+- CAN FD
+- Higher-layer protocol overview
+
+### Wireless and Networked
+
+- BLE architecture and protocol layers
+- Advertising and scanning
+- Connections and GATT
 - LR-WPAN / IEEE 802.15.4 fundamentals
 - MQTT and application protocols where relevant
-- Timeouts, failure handling and recovery
+
+### Robustness
+
+- Protocol framing and message integrity
+- Timeouts
+- Retries and backoff
+- Failure handling and recovery
+- Bus fault diagnosis
 
 ---
 
@@ -24,7 +48,11 @@ Gain comprehensive competence in communication protocols as part of the Embedded
 
 Examples:
 
-- Implement reusable protocol modules, inspect traffic using a logic analyser and investigate communication failures and recovery.
+- Implement a reusable framed protocol over UART with CRC and timeout handling
+- Implement an I2C driver and recover a stuck bus deliberately
+- Capture and decode SPI and I2C traffic with a logic analyser
+- Implement CAN transmission and reception with error-state handling
+- Investigate a communication failure to root cause
 
 ---
 

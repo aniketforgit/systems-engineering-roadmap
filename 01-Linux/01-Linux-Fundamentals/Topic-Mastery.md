@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in linux fundamentals as part of the Linux Systems and Kernel Development engineering track.
+Develop practical Linux proficiency and system understanding required for Linux system programming, kernel development and device-driver engineering.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -30,14 +32,18 @@ Gain comprehensive competence in linux fundamentals as part of the Linux Systems
 
 ### Remaining
 
-- Linux architecture and distributions
-- CLI and shell navigation
+- Linux architecture
+- Kernel space vs user space
 - Filesystem hierarchy
-- Files, directories, permissions and ownership
-- Users, groups and processes
-- Environment variables and system configuration
-- Package management and services
-- Bash scripting, automation and command-line utilities
+- Files and directories
+- Inodes and links
+- Users and groups
+- Permissions
+- Processes
+- Environment variables
+- Services
+- Package management
+- Bash scripting
 
 ---
 
@@ -89,7 +95,7 @@ Testing / Debugging Performed:
 
 | Date | Assessment | Score |
 |--------|--------|--------|
-|  |  |  |
+| 	 | 	  | 	   |
 
 Latest Score:
 

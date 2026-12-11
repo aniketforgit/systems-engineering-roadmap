@@ -2,23 +2,52 @@
 
 ## Objective
 
-Gain comprehensive competence in debugging, testing and fault analysis as part of the Embedded Firmware engineering track.
+Diagnose firmware failures systematically with hardware debug tools, and build automated testing that catches regressions before hardware does.
 
 ---
 
 ## Topics
 
-- JTAG/SWD
-- GDB
+### Debug Interfaces
+
+- JTAG and SWD
+- Debug probes
+- GDB with embedded targets
 - Breakpoints and watchpoints
 - Register and memory inspection
-- HardFault, UsageFault, BusFault and MemManage
-- Fault-status registers
-- Stack and memory corruption
-- Watchdogs
+- Semihosting and trace output
+
+### Fault Analysis
+
+- HardFault
+- UsageFault
+- BusFault
+- MemManage fault
+- Fault status registers
+- Stacked frame analysis
+- Fault handler implementation
+- Post-mortem fault logging
+
+### Failure Classes
+
+- Stack corruption
+- Memory corruption
 - Task hangs and deadlocks
-- Tracing and profiling
-- Unit and integration testing
+- Watchdog resets
+- Intermittent and timing-dependent failures
+
+### Observability
+
+- Tracing
+- Profiling
+- Instrumentation strategies
+- Logging in constrained systems
+
+### Testing
+
+- Unit testing firmware
+- Test doubles and hardware abstraction for testability
+- Integration testing
 - Hardware-in-the-loop testing
 - Static analysis
 - MISRA C awareness
@@ -29,7 +58,11 @@ Gain comprehensive competence in debugging, testing and fault analysis as part o
 
 Examples:
 
-- Introduce faults, analyse HardFaults, investigate stack corruption, implement watchdog recovery and build automated tests.
+- Implement a fault handler that decodes and logs fault status registers
+- Deliberately trigger each fault type and analyse the cause from the dump
+- Investigate a stack corruption to root cause
+- Implement watchdog-based recovery and verify it
+- Build an automated unit test suite that runs on host and on target
 
 ---
 

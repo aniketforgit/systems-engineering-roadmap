@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in pcie as part of the Linux Systems and Kernel Development engineering track.
+Understand PCIe architecture, enumeration and driver interaction well enough to develop and debug PCIe device drivers and investigate the kernel PCI subsystem from source.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -30,16 +32,33 @@ Gain comprehensive competence in pcie as part of the Linux Systems and Kernel De
 
 ### Remaining
 
-- PCIe architecture and hierarchy
+- PCIe topology and hierarchy
+- Root complex, switches and endpoints
+- Link training and lanes
+- Transaction layer, data link layer and physical layer
+- TLP structure
 - Configuration space
-- Enumeration
+- Capabilities and extended capabilities
+- Bus enumeration
+- Device identification
 - BARs and address mapping
-- MSI/MSI-X
-- DMA and IOMMU interaction
-- Power management
-- PCIe driver interaction
+- Resource assignment
+- Legacy interrupts
+- MSI
+- MSI-X
+- Interrupt vector allocation
+- DMA over PCIe
+- Bus mastering
+- IOMMU interaction
+- Address translation and DMA API usage
+- PCIe power management states
+- ASPM
+- AER and error reporting
+- Link recovery
+- PCI driver registration
+- probe and remove for PCI devices
+- Resource mapping in PCI drivers
 - Source investigation in drivers/pci/
-- Practical exploration using lspci and lspci -vv
 
 ---
 

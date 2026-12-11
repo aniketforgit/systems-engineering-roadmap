@@ -1,4 +1,4 @@
-# Documentation - Embedded Firmware
+# Documentation - Embedded
 
 Official documentation, specifications and standards. Prefer primary sources.
 

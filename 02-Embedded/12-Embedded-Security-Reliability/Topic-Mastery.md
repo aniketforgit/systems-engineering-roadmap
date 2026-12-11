@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in embedded security and reliability as part of the Embedded Firmware engineering track.
+Build firmware that resists tampering and recovers from faults, covering secure boot, authenticated updates, protection mechanisms and reliability engineering.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -30,20 +32,29 @@ Gain comprehensive competence in embedded security and reliability as part of th
 
 ### Remaining
 
-- Secure boot
 - Root of trust
+- Secure boot chain
 - Firmware authentication
-- Secure updates
-- Hash and signature fundamentals
+- Hash fundamentals
+- Signature fundamentals
+- Anti-rollback
 - Key storage and protection
-- Flash protection
+- Secure elements overview
+- Flash read and write protection
 - Debug-port security
-- MPU
-- Attack surface
-- Watchdog and fault recovery
+- Device identity
+- MPU-based isolation
+- Privilege separation in firmware
+- Attack surface analysis
+- Input validation
+- Fault-injection awareness
+- Watchdog design
+- Fault recovery strategies
+- Brown-out and power-fail handling
+- Error detection and reporting
+- Defensive design
 - Functional safety fundamentals
 - MISRA C
-- Reliability and defensive design
 
 ---
 

@@ -2,21 +2,60 @@
 
 ## Objective
 
-Gain comprehensive competence in development toolchain as part of the Linux Systems and Kernel Development engineering track.
+Understand how C source becomes a running program on Linux, and gain fluency with the compilation, build, debugging and version-control tools used throughout kernel and driver development.
 
 ---
 
 ## Topics
 
-- GCC and compilation stages
-- Preprocessing, compilation, assembly and linking
-- Static and shared libraries
-- ELF files and executable structure
-- Make and Makefiles
-- GDB and debugging
-- Git and collaborative development workflows
-- Cross-compilation and toolchains
-- Build and debugging workflows
+### Compilation Pipeline
+
+- GCC driver and compilation stages
+- Preprocessing
+- Compilation to assembly
+- Assembly to object code
+- Linking
+- Compiler flags and optimisation levels
+
+### Libraries and Binaries
+
+- Static libraries
+- Shared libraries
+- Dynamic linking and the loader
+- Symbol resolution and relocation
+- ELF file structure
+- Sections, segments and symbol tables
+
+### Build Systems
+
+- Make fundamentals
+- Makefile rules, targets and dependencies
+- Variables and pattern rules
+- Recursive and non-recursive builds
+- Kbuild basics
+
+### Debugging
+
+- GDB fundamentals
+- Breakpoints and watchpoints
+- Stack inspection and backtraces
+- Memory and register inspection
+- Core dump analysis
+
+### Version Control
+
+- Git object model
+- Branching and merging
+- Rebase and history rewriting
+- Collaborative development workflows
+- Patch-based workflows
+
+### Cross-Compilation
+
+- Toolchain components
+- Target triplets
+- sysroots
+- Cross-compilation workflow
 
 ---
 
@@ -24,7 +63,12 @@ Gain comprehensive competence in development toolchain as part of the Linux Syst
 
 Examples:
 
-- Write custom Makefiles, inspect ELF headers and sections using readelf/objdump, debug binaries with GDB.
+- Inspect intermediate output from each compilation stage
+- Build and link against static and shared libraries
+- Examine ELF structure with readelf, objdump and nm
+- Write non-trivial Makefiles for multi-file projects
+- Debug a crashing program and a core dump with GDB
+- Build a program using a cross-toolchain
 
 ---
 

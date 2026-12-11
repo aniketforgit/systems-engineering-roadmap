@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in development toolchain as part of the Linux Systems and Kernel Development engineering track.
+Understand how C source becomes a running program on Linux, and gain fluency with the compilation, build, debugging and version-control tools used throughout kernel and driver development.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -30,15 +32,37 @@ Gain comprehensive competence in development toolchain as part of the Linux Syst
 
 ### Remaining
 
-- GCC and compilation stages
-- Preprocessing, compilation, assembly and linking
-- Static and shared libraries
-- ELF files and executable structure
-- Make and Makefiles
-- GDB and debugging
-- Git and collaborative development workflows
-- Cross-compilation and toolchains
-- Build and debugging workflows
+- GCC driver and compilation stages
+- Preprocessing
+- Compilation to assembly
+- Assembly to object code
+- Linking
+- Compiler flags and optimisation levels
+- Static libraries
+- Shared libraries
+- Dynamic linking and the loader
+- Symbol resolution and relocation
+- ELF file structure
+- Sections, segments and symbol tables
+- Make fundamentals
+- Makefile rules, targets and dependencies
+- Variables and pattern rules
+- Recursive and non-recursive builds
+- Kbuild basics
+- GDB fundamentals
+- Breakpoints and watchpoints
+- Stack inspection and backtraces
+- Memory and register inspection
+- Core dump analysis
+- Git object model
+- Branching and merging
+- Rebase and history rewriting
+- Collaborative development workflows
+- Patch-based workflows
+- Toolchain components
+- Target triplets
+- sysroots
+- Cross-compilation workflow
 
 ---
 

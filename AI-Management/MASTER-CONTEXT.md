@@ -1036,7 +1036,7 @@ Day-level fields sit outside both: date, duration, session objective and whether
 - Standardise metadata and progress statuses.
 - Use scores out of 100.
 - Daily logs link to their assessment records.
-- Track topic coverage separately from demonstrated mastery.
+- Track topic coverage separately from demonstrated mastery. The Coverage list in a topic's mastery record shows what the topic contains; it is not a checklist that must be emptied before a topic can be Completed.
 - Completion requires evidence of all four learning stages.
 - Preserve original assessment answers, scores, feedback, weaknesses, revisions and practical evidence. A reassessment is a new file, not a revision of the previous one.
 - Record a resource when it proves useful, not when it is discovered.

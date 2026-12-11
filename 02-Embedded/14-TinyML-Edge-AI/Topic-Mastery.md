@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in tinyml and edge ai as part of the Embedded Firmware engineering track.
+Learn the foundations required to deploy and optimise machine-learning inference on constrained MCUs, ahead of the major MCU + RTOS + TinyML project.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -30,19 +32,31 @@ Gain comprehensive competence in tinyml and edge ai as part of the Embedded Firm
 
 ### Remaining
 
-- ML and inference fundamentals
-- Model architecture and selection
+- Machine learning fundamentals
+- Inference versus training
+- Model architectures suitable for MCUs
 - Training and evaluation fundamentals
-- Model conversion and deployment
-- Quantisation and pruning
-- TFLite Micro or an appropriate inference framework
-- CMSIS-NN and hardware acceleration where applicable
-- RAM and Flash optimisation
-- Sensor preprocessing and feature extraction
-- Real-time inference
-- Latency, throughput and power
-- RTOS task integration
+- Datasets and validation
+- Model conversion
+- Quantisation
+- Pruning
+- Operator support and fallbacks
 - Accuracy versus resource trade-offs
+- TFLite Micro
+- Alternative inference frameworks
+- Operator kernels
+- CMSIS-NN
+- Hardware acceleration where applicable
+- RAM and Flash budgeting
+- Tensor arena sizing
+- Real-time inference
+- Latency and throughput measurement
+- Power cost of inference
+- Sensor data acquisition
+- Preprocessing and feature extraction
+- Buffering and windowing
+- RTOS task integration
+- Result handling and actuation
 
 ---
 

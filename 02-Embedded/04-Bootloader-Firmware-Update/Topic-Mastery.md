@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in bootloader and firmware update as part of the Embedded Firmware engineering track.
+Design and implement a reliable firmware update path, including validation, rollback and recovery from interrupted updates.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -30,14 +32,30 @@ Gain comprehensive competence in bootloader and firmware update as part of the E
 
 ### Remaining
 
-- Bootloader architecture
-- Application validation
+- Bootloader responsibilities
+- Boot decision logic
+- Memory partitioning
+- Jump to application
+- Peripheral deinitialisation before handover
+- Transport selection
+- Image reception and staging
 - Flash programming and erase constraints
-- CRC and firmware integrity
-- A/B images and rollback
+- Write alignment and page handling
+- Progress and state tracking
+- CRC verification
+- Firmware integrity
+- Version and compatibility checks
+- Application validation before boot
+- A/B images
+- Rollback
 - Recovery mechanisms
-- Secure boot fundamentals
 - Interrupted-update handling
+- Power-loss safety
+- Update state persistence
+- Secure boot fundamentals
+- Signature verification
+- Anti-rollback protection
+- Key handling overview
 
 ---
 

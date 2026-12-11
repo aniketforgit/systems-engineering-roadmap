@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in embedded linux as part of the Linux Systems and Kernel Development engineering track.
+Learn to bring up and customise Linux on embedded hardware: bootloader, kernel configuration, root filesystem, cross-toolchains and board-level debugging.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -30,13 +32,29 @@ Gain comprehensive competence in embedded linux as part of the Linux Systems and
 
 ### Remaining
 
-- U-Boot
-- Kernel configuration
-- Root filesystem
+- U-Boot architecture
+- U-Boot configuration and build
+- U-Boot environment and commands
+- Boot scripts
+- Kernel and Device Tree loading
+- Kernel configuration for a board
+- Board support and Device Tree
+- Kernel size and feature trade-offs
+- Driver enablement
+- Root filesystem layout
+- BusyBox
 - Init and startup sequence
-- Toolchains and cross-compilation
-- Board bring-up
-- Customisation and debugging
+- Device nodes and udev/mdev
+- Filesystem types for flash and eMMC
+- Cross-toolchain construction
+- sysroots and libraries
+- Cross-compiling applications
+- Debugging cross-compiled binaries
+- Bring-up sequence
+- Serial console and early debugging
+- Peripheral enablement
+- Customisation
+- Field debugging techniques
 
 ---
 

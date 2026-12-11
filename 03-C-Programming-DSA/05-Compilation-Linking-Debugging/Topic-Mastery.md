@@ -24,6 +24,8 @@ Understand what the toolchain does to your code and be able to debug at the leve
 
 ## Coverage
 
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
+
 ### Covered
 
 -

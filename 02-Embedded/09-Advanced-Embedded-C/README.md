@@ -2,21 +2,51 @@
 
 ## Objective
 
-Gain comprehensive competence in advanced embedded c as part of the Embedded Firmware engineering track.
+Apply C precisely in a constrained, concurrent, hardware-facing environment, connecting to the continuous C programming track without repeating introductory material.
 
 ---
 
 ## Topics
 
-- Pointers and memory layout
-- volatile and const
-- Register access
-- Function pointers and callbacks
-- Bit manipulation
-- Alignment
+### Memory and Pointers
+
+- Pointer semantics and memory layout
+- Pointer arithmetic and aliasing
+- Alignment requirements
+- Structure packing and padding
+- Type punning and unions
+
+### Hardware Access
+
+- volatile semantics and correct use
+- const correctness
+- Memory-mapped register access
+- Register definition patterns
+- Bitfields and their portability pitfalls
+- Bit manipulation techniques
+
+### Abstraction
+
+- Function pointers
+- Callback design
+- Driver abstraction layers
+- Opaque types and encapsulation
+- Macros and inline functions
+
+### Constrained Programming
+
 - Memory-constrained programming
+- Avoiding dynamic allocation
+- Code size and optimisation effects
+- Compiler behaviour and intrinsics
+
+### Correctness
+
 - ISR-safe code
-- Concurrency and defensive coding
+- Concurrency-safe data access
+- Undefined behaviour in embedded code
+- Defensive coding
+- Error propagation patterns
 
 ---
 
@@ -24,7 +54,11 @@ Gain comprehensive competence in advanced embedded c as part of the Embedded Fir
 
 Examples:
 
-- Write robust low-level drivers, ISR-safe data structures, and defensive embedded design patterns.
+- Implement register access layers using both struct overlays and macros and compare generated code
+- Demonstrate a bug caused by a missing volatile and analyse the disassembly
+- Implement a callback-based driver interface
+- Measure code size impact of design choices
+- Write ISR-safe shared-data access and prove its correctness
 
 ---
 

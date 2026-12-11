@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in advanced embedded c as part of the Embedded Firmware engineering track.
+Apply C precisely in a constrained, concurrent, hardware-facing environment, connecting to the continuous C programming track without repeating introductory material.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -30,15 +32,31 @@ Gain comprehensive competence in advanced embedded c as part of the Embedded Fir
 
 ### Remaining
 
-- Pointers and memory layout
-- volatile and const
-- Register access
-- Function pointers and callbacks
-- Bit manipulation
-- Alignment
+- Pointer semantics and memory layout
+- Pointer arithmetic and aliasing
+- Alignment requirements
+- Structure packing and padding
+- Type punning and unions
+- volatile semantics and correct use
+- const correctness
+- Memory-mapped register access
+- Register definition patterns
+- Bitfields and their portability pitfalls
+- Bit manipulation techniques
+- Function pointers
+- Callback design
+- Driver abstraction layers
+- Opaque types and encapsulation
+- Macros and inline functions
 - Memory-constrained programming
+- Avoiding dynamic allocation
+- Code size and optimisation effects
+- Compiler behaviour and intrinsics
 - ISR-safe code
-- Concurrency and defensive coding
+- Concurrency-safe data access
+- Undefined behaviour in embedded code
+- Defensive coding
+- Error propagation patterns
 
 ---
 

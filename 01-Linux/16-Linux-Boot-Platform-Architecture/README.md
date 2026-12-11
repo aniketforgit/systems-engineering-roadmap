@@ -2,19 +2,48 @@
 
 ## Objective
 
-Gain comprehensive competence in linux boot and platform architecture as part of the Linux Systems and Kernel Development engineering track.
+Understand the complete boot path from firmware to init, and gain the ability to debug failures at each stage of platform initialisation.
 
 ---
 
 ## Topics
 
-- Firmware-to-bootloader-to-kernel-to-init sequence
-- UEFI
+### Boot Sequence
+
+- Firmware to bootloader to kernel to init
+- Power-on and reset behaviour
+- Bootloader responsibilities
+- Kernel image loading and decompression
+- Early kernel initialisation
+- init and the first user-space process
+
+### Firmware Interfaces
+
+- BIOS and UEFI
+- UEFI boot services and variables
+- EFI stub boot
 - Secure Boot
+- ACPI overview
+
+### Device Description
+
 - Device Tree boot
-- Kernel image loading
+- Device Tree blob loading
+- Platform description and resource discovery
+
+### Early User Space
+
 - initramfs and initrd
-- Platform initialisation and boot debugging
+- Early mount and pivot_root
+- init systems
+- systemd boot sequence
+
+### Debugging
+
+- Early printk and console setup
+- Boot parameter debugging
+- Boot failure analysis
+- Boot time measurement
 
 ---
 
@@ -22,7 +51,11 @@ Gain comprehensive competence in linux boot and platform architecture as part of
 
 Examples:
 
-- Inspect and debug kernel boot sequence and build custom initramfs images.
+- Build a custom initramfs and boot it
+- Boot a kernel through each stage under QEMU with logging at each step
+- Deliberately break the boot and diagnose the stage of failure
+- Measure and analyse boot time
+- Boot a Device Tree based target and inspect the live Device Tree
 
 ---
 

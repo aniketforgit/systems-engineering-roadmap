@@ -2,22 +2,50 @@
 
 ## Objective
 
-Gain comprehensive competence in kernel debugging and crash analysis as part of the Linux Systems and Kernel Development engineering track.
+Develop the ability to diagnose kernel failures from first principles: read Oops output, analyse crash dumps, debug live kernels and perform systematic root-cause analysis.
 
 ---
 
 ## Topics
 
-- Kernel Oops, Panic and WARN_ON
-- Stack traces
-- kdump and crash
-- kgdb
+### Failure Reports
+
+- Kernel Oops
+- Kernel Panic
+- WARN_ON and BUG_ON
+- Stack traces and symbol resolution
+- Decoding register dumps
+- Taint flags
+
+### Crash Dumps
+
+- kdump and kexec
+- vmcore capture
+- The crash utility
+- Dump analysis workflow
+
+### Live Debugging
+
+- kgdb and kdb
+- GDB against a QEMU kernel
+- Breakpoints in kernel code
+- Inspecting kernel data structures
+
+### Failure Classes
+
 - Lockups and hung tasks
+- Soft and hard lockup detectors
 - Memory corruption
+- Use-after-free and double-free
+- KASAN and other sanitisers
 - Deadlocks and race conditions
+
+### Reproduction
+
 - Kernel module fault injection
 - QEMU-based crash reproduction
-- Core dump and crash-dump analysis
+- Minimal reproducers
+- Bisection
 
 ---
 
@@ -25,7 +53,11 @@ Gain comprehensive competence in kernel debugging and crash analysis as part of 
 
 Examples:
 
-- Trigger and analyse kernel Oops/Panic dumps using crash utility and QEMU.
+- Write a module that triggers an Oops and analyse the output fully
+- Configure kdump and analyse a captured vmcore
+- Debug a running kernel under QEMU with GDB
+- Introduce a use-after-free and catch it with KASAN
+- Reproduce and bisect a deliberately introduced regression
 
 ---
 

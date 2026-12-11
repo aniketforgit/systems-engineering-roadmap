@@ -2,19 +2,43 @@
 
 ## Objective
 
-Gain comprehensive competence in buildroot as part of the Linux Systems and Kernel Development engineering track.
+Understand Buildroot's architecture and build process well enough to produce customised, reproducible embedded Linux images rather than only running its commands.
 
 ---
 
 ## Topics
 
-- Buildroot architecture
-- Configuration
-- Packages
+### Architecture
+
+- Buildroot design and philosophy
+- Build process stages
+- Directory structure
+- Output tree layout
+- Buildroot versus Yocto trade-offs
+
+### Configuration
+
+- menuconfig and defconfigs
+- Target architecture and toolchain options
+- External toolchains
+- Reproducible configuration management
+
+### Packages
+
+- Package infrastructure
+- Writing a custom package
+- Package dependencies
+- Patching packages
+- Out-of-tree packages
+
+### Images
+
 - Root filesystem generation
-- Kernel and bootloader integration
+- Filesystem image formats
+- Kernel integration
+- Bootloader integration
+- Post-build and post-image scripts
 - Image customisation
-- Buildroot versus Yocto
 
 ---
 
@@ -22,7 +46,11 @@ Gain comprehensive competence in buildroot as part of the Linux Systems and Kern
 
 Examples:
 
-- Build custom embedded images using Buildroot.
+- Build a bootable image for a target board or QEMU
+- Add a custom package containing your own application
+- Modify kernel configuration through Buildroot
+- Customise the root filesystem with overlays and post-build scripts
+- Document a reproducible build procedure
 
 ---
 

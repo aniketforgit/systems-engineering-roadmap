@@ -2,24 +2,52 @@
 
 ## Objective
 
-Gain comprehensive competence in arm cortex-m internals as part of the Embedded Firmware engineering track.
+Understand Cortex-M processor behaviour from a firmware developer's perspective: execution modes, registers, the exception model and the memory map.
 
 ---
 
 ## Topics
 
+### Core Architecture
+
 - Cortex-M3/M4 architecture
-- General-purpose and special registers
-- Thread and Handler modes
-- Exception model
+- General-purpose registers
+- Special registers
+- Thread mode and Handler mode
+- Privileged and unprivileged execution
+- Instruction set overview
+
+### Stacks and Control
+
 - MSP and PSP
-- CONTROL, PRIMASK, BASEPRI and FAULTMASK
-- NVIC and interrupt priorities
-- Memory map and address decoding
-- AHB/APB bus concepts as needed for firmware
+- Stack frames on exception entry
+- CONTROL register
+- PRIMASK, BASEPRI and FAULTMASK
+
+### Exception Model
+
+- Exception types and vector table
 - Exception entry and return
-- Alignment, endianness and memory ordering
+- EXC_RETURN
+- Tail-chaining and late arrival
+- NVIC
+- Interrupt priorities and grouping
+- Priority preemption
+
+### Memory and Buses
+
+- Memory map and address decoding
+- Bit-banding
+- AHB and APB bus concepts as needed for firmware
+- Alignment
+- Endianness
+- Memory ordering and barriers
+
+### Protection
+
 - MPU fundamentals
+- MPU regions and attributes
+- MPU use cases in firmware
 
 ---
 
@@ -27,7 +55,11 @@ Gain comprehensive competence in arm cortex-m internals as part of the Embedded 
 
 Examples:
 
-- Inspect registers with a debugger, trace exception entry/return, examine stack frames and experiment with MPU configuration.
+- Inspect core registers with a debugger during execution
+- Trace exception entry and return and decode the stacked frame
+- Examine EXC_RETURN values for different exception sources
+- Experiment with BASEPRI versus PRIMASK masking
+- Configure the MPU and trigger a protected-region fault
 
 ---
 

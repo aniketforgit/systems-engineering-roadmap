@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in virtualisation and qemu as part of the Linux Systems and Kernel Development engineering track.
+Establish QEMU as a repeatable kernel development and debugging environment, and understand the virtualisation mechanisms that make it work.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -31,13 +33,28 @@ Gain comprehensive competence in virtualisation and qemu as part of the Linux Sy
 ### Remaining
 
 - Type 1 and Type 2 hypervisors
-- KVM
-- QEMU
-- VirtIO
-- CPU and memory virtualisation
-- Custom kernel booting
-- Kernel module testing
-- GDB-based debugging
+- CPU virtualisation
+- Memory virtualisation and nested paging
+- I/O virtualisation
+- Device passthrough and SR-IOV overview
+- KVM architecture
+- KVM and QEMU interaction
+- vCPU execution
+- KVM ioctl interface
+- QEMU architecture
+- Machine and device models
+- Emulation versus acceleration
+- Command-line configuration
+- Disk images and snapshots
+- VirtIO architecture
+- Virtqueues
+- VirtIO device drivers
+- Paravirtualised I/O performance
+- Booting custom kernels
+- Root filesystem and initramfs for testing
+- Kernel module testing in a VM
+- GDB-based kernel debugging
+- Snapshot-based reproducible testing
 
 ---
 

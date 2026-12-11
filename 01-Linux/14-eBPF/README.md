@@ -2,20 +2,50 @@
 
 ## Objective
 
-Gain comprehensive competence in ebpf as part of the Linux Systems and Kernel Development engineering track.
+Use eBPF as a first-class observability and tracing tool, understanding the execution model, verifier constraints and maps well enough to write and debug custom programs.
 
 ---
 
 ## Topics
 
-- eBPF architecture
-- Verifier and maps
+### Architecture
+
+- eBPF execution model
+- eBPF instruction set and JIT
+- Program types
+- Attach points
+- Helper functions
+- The verifier and its constraints
+
+### Data and Communication
+
+- Map types
+- Per-CPU maps
+- Ring buffers and perf buffers
+- User-space and kernel communication
+
+### Tracing Attachments
+
 - Tracepoints
-- kprobes and uprobes
-- Perf integration
-- Observability
-- System-call and process tracing
-- Latency and resource analysis
+- kprobes and kretprobes
+- uprobes
+- Perf event integration
+- BTF and CO-RE
+
+### Tooling
+
+- bpftrace
+- libbpf
+- BCC
+- bpftool
+
+### Applications
+
+- System-call tracing
+- Process and scheduler observability
+- Latency analysis
+- Resource usage analysis
+- Networking and security use cases
 
 ---
 
@@ -23,7 +53,11 @@ Gain comprehensive competence in ebpf as part of the Linux Systems and Kernel De
 
 Examples:
 
-- Write and attach custom eBPF programs for system tracing and observability.
+- Write bpftrace one-liners for syscall and latency analysis
+- Write a libbpf program with a map and ring buffer output
+- Trace a kernel function's arguments and return values
+- Build a small custom observability tool for a real question
+- Investigate and resolve a verifier rejection
 
 ---
 

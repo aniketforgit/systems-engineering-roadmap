@@ -2,21 +2,53 @@
 
 ## Objective
 
-Gain comprehensive competence in computer architecture as part of the Linux Systems and Kernel Development engineering track.
+Understand how CPUs execute instructions, how memory is addressed and cached, and how hardware behaviour explains performance and concurrency effects observed in kernel and driver code.
 
 ---
 
 ## Topics
 
-- CPU execution model, registers and instruction cycle
+### CPU Execution
+
+- CPU execution model
+- Registers and register files
+- Instruction cycle
+- Instruction set fundamentals
+- Privilege levels in hardware
+
+### Caches
+
 - Cache hierarchy: L1, L2 and L3
-- Cache coherence
-- TLB and MMU
+- Cache lines and associativity
+- Cache hits, misses and replacement
+- Write-back and write-through
+- Cache coherence protocols
+- False sharing
+
+### Memory Management Hardware
+
+- MMU
+- TLB
 - Virtual-to-physical address translation
 - Page-table walks
-- Memory ordering
-- CPU pipelines and branch prediction
-- Multicore execution and shared-memory behaviour
+- Page sizes and huge pages
+
+### Memory Ordering
+
+- Program order versus execution order
+- Memory models
+- Store buffers
+- Memory barriers at hardware level
+
+### Pipelines and Parallelism
+
+- CPU pipelines
+- Hazards and stalls
+- Branch prediction
+- Speculative execution
+- Out-of-order execution
+- Multicore execution
+- Shared-memory behaviour
 
 ---
 
@@ -24,7 +56,11 @@ Gain comprehensive competence in computer architecture as part of the Linux Syst
 
 Examples:
 
-- Analyse cache effects, inspect memory ordering and alignment behaviour with test benchmarks.
+- Measure cache-line effects and false sharing experimentally
+- Measure TLB miss cost with varying access patterns
+- Observe branch misprediction cost with a microbenchmark
+- Inspect cache and CPU topology on the host system
+- Correlate perf counters with architectural behaviour
 
 ---
 

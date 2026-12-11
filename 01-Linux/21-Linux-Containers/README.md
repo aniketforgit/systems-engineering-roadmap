@@ -2,18 +2,42 @@
 
 ## Objective
 
-Gain comprehensive competence in linux containers as part of the Linux Systems and Kernel Development engineering track.
+Understand containers as a composition of kernel mechanisms rather than as a product, and be able to build isolation primitives directly from namespaces and cgroups.
 
 ---
 
 ## Topics
 
-- Namespaces
-- cgroups
-- seccomp
-- Isolation
+### Namespaces
+
+- Namespace concept
+- PID namespace
+- Mount namespace
+- Network namespace
+- UTS, IPC and user namespaces
+- Namespace lifecycle and APIs
+
+### cgroups
+
+- cgroup v1 and v2
+- Controllers
+- CPU, memory and I/O limits
+- cgroup hierarchy and delegation
+- Resource accounting
+
+### Security Mechanisms
+
+- Capabilities
+- seccomp filters
+- Mount and filesystem isolation
+- Rootless containers
+
+### Container Platforms
+
 - Docker fundamentals
-- OCI architecture
+- Container images and layers
+- OCI runtime and image specifications
+- runc and containerd overview
 
 ---
 
@@ -21,7 +45,11 @@ Gain comprehensive competence in linux containers as part of the Linux Systems a
 
 Examples:
 
-- Implement container isolation primitives (namespaces and cgroups) from scratch or using system APIs.
+- Create an isolated environment manually with unshare and chroot
+- Write a minimal container runtime in C using clone and namespaces
+- Apply cgroup limits and demonstrate enforcement
+- Apply a seccomp filter and observe blocked syscalls
+- Compare a hand-built container with a Docker container
 
 ---
 

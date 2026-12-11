@@ -24,6 +24,8 @@ Master the parts of C that separate competent systems engineers from application
 
 ## Coverage
 
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
+
 ### Covered
 
 -

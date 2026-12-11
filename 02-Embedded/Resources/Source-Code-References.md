@@ -1,15 +1,14 @@
-# Source-Code References - Embedded Firmware
+# Source-Code References - Embedded
 
 Source locations worth returning to, and what was found there.
 
-Findings specific to a single topic belong in that topic's Topic-Mastery.md. This file holds reusable navigation aids.
+Findings specific to a single topic belong in that topic's `Topic-Mastery.md`. This file holds reusable navigation aids.
 
 Useful to record here:
 
-- CMSIS Core and Device header files
-- FreeRTOS and Zephyr kernel implementations (scheduler, queues, semaphores, context switch)
-- MCU startup and linker script references
-- Peripheral driver reference implementations
+- FreeRTOS and Zephyr source paths investigated, with findings
+- Vendor startup, linker and peripheral driver code worth reading
+- CMSIS and architecture reference locations
 
 ---
 

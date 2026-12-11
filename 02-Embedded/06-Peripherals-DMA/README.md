@@ -2,25 +2,53 @@
 
 ## Objective
 
-Gain comprehensive competence in peripherals and dma as part of the Embedded Firmware engineering track.
+Implement and debug register-level peripheral drivers, including interrupt-driven and DMA-based data paths, at the depth required for firmware engineering.
 
 ---
 
 ## Topics
 
-- GPIO
-- UART
-- SPI
-- I2C/I3C
-- CAN/CAN FD
-- ADC/DAC
-- PWM
-- Timers
-- DMA
-- Circular and double buffering
-- Interrupt-driven peripheral operation
+### Digital I/O and Timing
+
+- GPIO configuration and modes
+- Timers and counters
+- Input capture and output compare
+- PWM generation
 - Clock trees and peripheral clocks
+
+### Serial Peripherals
+
+- UART controller operation
+- SPI controller operation
+- I2C controller operation
+- I3C fundamentals
+- CAN and CAN FD controller operation
+
+### Analog Interfaces
+
+- ADC operation and sampling
+- ADC triggering and sequencing
+- DAC operation
+- Reference and resolution considerations
+
+### DMA
+
+- DMA controller architecture
+- Channels, streams and requests
+- Memory-to-memory and peripheral transfers
+- Circular buffering
+- Double buffering
+- DMA interrupts and completion handling
+- DMA and cache coherency
+- DMA race conditions
+
+### Driver Construction
+
+- Register-level driver structure
+- Interrupt-driven peripheral operation
+- Error and status handling
 - Low-power peripheral operation
+- Reusable driver abstractions
 
 ---
 
@@ -28,7 +56,11 @@ Gain comprehensive competence in peripherals and dma as part of the Embedded Fir
 
 Examples:
 
-- Develop register-level drivers, implement interrupt/DMA communication, investigate DMA races and buffer corruption, and measure throughput and latency.
+- Write register-level GPIO, UART and SPI drivers without vendor HAL abstraction
+- Implement interrupt-driven and DMA-driven UART reception and compare them
+- Implement a circular DMA buffer and handle half and full transfer events
+- Investigate and fix a DMA buffer corruption scenario
+- Measure throughput and latency for each transfer strategy
 
 ---
 

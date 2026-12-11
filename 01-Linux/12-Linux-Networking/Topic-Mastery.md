@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in linux networking as part of the Linux Systems and Kernel Development engineering track.
+Understand networking from the socket API down to the kernel packet path, including sk_buff handling, NAPI and the RX/TX paths, plus practical server implementation and diagnosis.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -31,15 +33,34 @@ Gain comprehensive competence in linux networking as part of the Linux Systems a
 ### Remaining
 
 - OSI and TCP/IP models
-- TCP and UDP
+- IP addressing and routing
+- TCP connection lifecycle
+- TCP flow and congestion control
+- UDP
+- ICMP
+- Socket API
+- TCP server and client implementation
+- UDP communication
 - Unix domain sockets
 - select, poll and epoll
+- Non-blocking and event-driven servers
+- sk_buff structure and lifetime
+- net_device
+- RX path
+- TX path
+- NAPI
+- SoftIRQ in networking
+- Netfilter hooks
+- Queueing disciplines
+- Interface configuration
+- Routing tables
 - Network namespaces
-- Packet capture and routing
-- TCP server/client implementation
-- epoll-based server
+- Virtual interfaces and bridges
+- Packet capture
+- tcpdump and Wireshark
+- ss and netstat
 - Network monitoring
-- Kernel networking: sk_buff, net_device, NAPI, SoftIRQ and RX/TX paths
+- Throughput and latency measurement
 
 ---
 

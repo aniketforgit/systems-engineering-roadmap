@@ -24,6 +24,8 @@ Study and implement the data structures actually used in kernels, drivers and fi
 
 ## Coverage
 
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
+
 ### Covered
 
 -

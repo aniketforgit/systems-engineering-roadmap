@@ -2,21 +2,52 @@
 
 ## Objective
 
-Gain comprehensive competence in interrupts and real-time behaviour as part of the Embedded Firmware engineering track.
+Design interrupt-driven firmware with predictable timing, and be able to reason about and measure latency, preemption and determinism.
 
 ---
 
 ## Topics
 
+### Interrupt Mechanics
+
 - Interrupt latency
-- Priority, preemption and nesting
-- Critical sections
-- ISR design
-- ISR-to-task communication
+- Priority and preemption
+- Interrupt nesting
 - Interrupt masking
+- Pending and active states
+- Spurious and shared interrupts
+
+### ISR Design
+
+- ISR responsibilities and constraints
+- Short ISR principle
 - Deferred processing
-- Reentrancy and race conditions
-- WCET, deadlines, jitter and determinism
+- ISR-to-task communication
+- Reentrancy
+- Race conditions with ISRs
+
+### Critical Sections
+
+- Critical section techniques
+- Interrupt disabling cost
+- Atomic access to shared data
+- volatile and compiler effects
+
+### Real-Time Properties
+
+- WCET
+- Deadlines
+- Jitter
+- Determinism
+- Priority inversion
+- Schedulability reasoning
+
+### Data Transfer Strategies
+
+- Polling
+- Interrupt-driven transfer
+- DMA-driven transfer
+- Trade-off analysis
 
 ---
 
@@ -24,7 +55,11 @@ Gain comprehensive competence in interrupts and real-time behaviour as part of t
 
 Examples:
 
-- Measure interrupt latency, experiment with nested interrupts and priority inversion, and compare polling, interrupt and DMA-based approaches.
+- Measure interrupt latency with a GPIO toggle and a logic analyser or timer
+- Demonstrate nested interrupts with different priority configurations
+- Reproduce priority inversion and measure its effect
+- Implement ISR-to-task handoff with a lock-free buffer
+- Compare polling, interrupt and DMA approaches for the same peripheral
 
 ---
 

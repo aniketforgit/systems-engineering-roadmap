@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in rtos internals as part of the Embedded Firmware engineering track.
+Understand how an RTOS actually works by reading its source: scheduling, context switching, synchronisation primitives and their real-time implications.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -30,22 +32,40 @@ Gain comprehensive competence in rtos internals as part of the Embedded Firmware
 
 ### Remaining
 
-- FreeRTOS and Zephyr
-- Scheduler architecture
+- RTOS architecture
 - Preemptive and cooperative scheduling
-- Context switching
-- TCB and task stacks
-- Tick and tickless operation
-- Task priorities
+- Ready lists and priorities
+- Tick-based scheduling
+- Tickless idle
+- Time slicing
+- Real-time scheduling theory
+- Task control block
+- Task stacks and sizing
+- Task states and transitions
+- Context switch implementation
+- Idle task
+- Stack overflow detection
+- Queues
+- Semaphores
+- Mutexes
 - Priority inversion and inheritance
-- Queues, mutexes and semaphores
-- Event groups and task notifications
-- Memory allocation
+- Event groups
+- Task notifications
+- Timeouts and blocking semantics
+- RTOS memory allocation schemes
+- Static versus dynamic object creation
 - ISR-safe APIs
-- Deadlocks, races and reentrancy
-- Thread safety and lock-free fundamentals
+- Critical sections in an RTOS
+- Thread safety
+- Lock-free fundamentals
 - SMP fundamentals
-- Real-time scheduling
+- Deadlocks in RTOS designs
+- Race conditions and reentrancy
+- Scheduling latency
+- Debugging RTOS behaviour
+- FreeRTOS kernel source
+- Zephyr kernel source
+- Comparison of design choices
 
 ---
 

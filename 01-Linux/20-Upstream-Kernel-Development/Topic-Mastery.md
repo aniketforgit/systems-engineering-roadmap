@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in upstream kernel development as part of the Linux Systems and Kernel Development engineering track.
+Become fluent in the upstream kernel contribution process and contribute progressively, starting early and continuing throughout the Linux phase.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -31,14 +33,28 @@ Gain comprehensive competence in upstream kernel development as part of the Linu
 ### Remaining
 
 - Kernel mailing lists
-- Maintainer structure
-- Patch generation (git format-patch and git send-email)
-- Signed-off-by
-- Coding style
-- Review and revision
-- Stable trees
-- LKML workflow
-- Documentation patches, bug fixes and driver improvements
+- Maintainer structure and MAINTAINERS
+- Subsystem trees
+- Stable trees and backports
+- Release cycle and merge windows
+- Patch generation with git format-patch
+- git send-email configuration
+- Commit message conventions
+- Signed-off-by and the DCO
+- Patch series and cover letters
+- Versioning and revisions
+- Kernel coding style
+- checkpatch.pl
+- Documentation requirements
+- Testing expectations
+- Responding to review feedback
+- Revising and resubmitting
+- Review etiquette
+- Reviewing others' patches
+- Documentation patches
+- Bug fixes
+- Driver improvements
+- Cleanup and refactoring patches
 
 ---
 

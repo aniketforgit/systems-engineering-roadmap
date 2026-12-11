@@ -1,4 +1,4 @@
-# Books - Linux Systems and Kernel Development
+# Books - Linux
 
 Record what each book is genuinely useful for, and which topics it supports. A title alone is not useful later.
 

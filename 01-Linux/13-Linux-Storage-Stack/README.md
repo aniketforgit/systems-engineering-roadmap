@@ -2,19 +2,43 @@
 
 ## Objective
 
-Gain comprehensive competence in linux storage stack as part of the Linux Systems and Kernel Development engineering track.
+Understand how I/O travels from the filesystem through the block layer to the device, and how storage drivers, queues and schedulers determine performance.
 
 ---
 
 ## Topics
 
-- Block layer
+### Block Layer
+
+- Block layer architecture
+- bio structure
+- Request construction and merging
 - Request queues
-- I/O schedulers
-- NVMe and SSD fundamentals
-- Filesystem interaction
-- Storage drivers
+- blk-mq and multi-queue architecture
+- Plugging
+
+### I/O Scheduling
+
+- I/O scheduler role
+- mq-deadline, BFQ and Kyber
+- Scheduler selection and tuning
+- Latency versus throughput trade-offs
+
+### Devices and Drivers
+
+- Block device drivers
+- SCSI layer overview
+- NVMe architecture
+- NVMe queues and commands
+- SSD fundamentals and wear behaviour
 - Source investigation in block/ and drivers/nvme/
+
+### Filesystem Interaction
+
+- Page cache and writeback
+- Buffered versus direct I/O
+- fsync and durability
+- Filesystem to block layer path
 
 ---
 
@@ -22,7 +46,11 @@ Gain comprehensive competence in linux storage stack as part of the Linux System
 
 Examples:
 
-- Inspect block layer request queues and I/O scheduling policies.
+- Write a minimal block device driver
+- Trace an I/O request from write() to device submission
+- Compare I/O schedulers under a controlled workload
+- Measure buffered versus direct I/O latency and throughput
+- Inspect NVMe queue structure and device characteristics
 
 ---
 

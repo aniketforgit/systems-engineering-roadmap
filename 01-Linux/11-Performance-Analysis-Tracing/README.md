@@ -2,24 +2,51 @@
 
 ## Objective
 
-Gain comprehensive competence in performance analysis and tracing as part of the Linux Systems and Kernel Development engineering track.
+Learn to measure rather than guess: use perf, ftrace, tracepoints and probes to locate bottlenecks, quantify latency and justify performance conclusions with evidence.
 
 ---
 
 ## Topics
 
-- perf
-- ftrace
-- Tracepoints
-- kprobes and uprobes
-- Perf events
-- Dynamic debug
+### perf
+
+- perf architecture
+- Perf events and counters
+- Sampling and profiling
+- perf record, report and stat
+- Flame graphs
+
+### ftrace
+
+- ftrace architecture
+- Function tracer
 - Function graph tracer
-- Scheduler analysis
+- Trace events
+- trace-cmd
+
+### Probes
+
+- Tracepoints
+- kprobes
+- kretprobes
+- uprobes
+- Dynamic debug
+
+### Analysis Targets
+
+- Scheduler analysis and latency
 - Page-fault analysis
 - Interrupt latency
+- Lock contention
+- I/O latency
 - CPU hotspot identification
-- Bottleneck investigation and performance measurement
+
+### Methodology
+
+- Baseline measurement
+- Bottleneck investigation
+- Statistical validity of measurements
+- Performance regression tracking
 
 ---
 
@@ -27,7 +54,11 @@ Gain comprehensive competence in performance analysis and tracing as part of the
 
 Examples:
 
-- Trace kernel function execution and measure performance bottlenecks using perf and ftrace.
+- Profile a CPU-bound workload and identify the hotspot
+- Trace a system call path end to end with ftrace
+- Attach a kprobe to a kernel function and extract arguments
+- Measure scheduling latency and interrupt latency
+- Produce a before-and-after performance report for an optimisation
 
 ---
 

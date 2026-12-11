@@ -2,20 +2,50 @@
 
 ## Objective
 
-Gain comprehensive competence in startup, boot and linker as part of the Embedded Firmware engineering track.
+Understand everything that happens between reset and main(), and be able to write and modify startup code and linker scripts rather than treating them as vendor-supplied black boxes.
 
 ---
 
 ## Topics
 
-- Reset sequence and reset handler
-- Vector table
-- Startup assembly and C runtime initialisation
-- RAM initialisation
-- Linker scripts and memory sections
-- Bootloader/application separation
+### Reset and Vector Table
+
+- Reset sequence
+- Reset handler
+- Vector table layout and placement
+- Vector table relocation
+- Initial stack pointer
+
+### C Runtime Initialisation
+
+- Startup assembly
+- C runtime initialisation
+- .data copy from Flash to RAM
+- .bss zeroing
+- Static constructor handling
+- Entry into main()
+
+### Linker Scripts
+
+- Linker script syntax
+- MEMORY and SECTIONS
+- Symbols exported to code
+- Memory region sizing
+- Custom section placement
+
+### Flash and Images
+
 - Flash erase and programming fundamentals
-- Firmware integrity using CRC and cryptographic fundamentals
+- Flash sector and page constraints
+- Image layout
+- Bootloader and application separation
+- Application handover
+
+### Integrity
+
+- CRC fundamentals
+- Firmware integrity verification
+- Cryptographic hash fundamentals
 
 ---
 
@@ -23,7 +53,11 @@ Gain comprehensive competence in startup, boot and linker as part of the Embedde
 
 Examples:
 
-- Create a basic startup flow, inspect linker output and implement a simple application handover.
+- Write a minimal startup file and linker script from scratch and boot to main()
+- Verify .data and .bss initialisation by inspecting memory before and after
+- Relocate the vector table and validate interrupt dispatch
+- Split Flash into bootloader and application regions
+- Implement a simple application handover with integrity checking
 
 ---
 

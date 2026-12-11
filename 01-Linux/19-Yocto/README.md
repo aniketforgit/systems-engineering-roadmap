@@ -2,24 +2,52 @@
 
 ## Objective
 
-Gain comprehensive competence in yocto as part of the Linux Systems and Kernel Development engineering track.
+Understand the Yocto architecture, metadata model and build process in depth, and be able to create custom layers, images and kernel configurations for a real target.
 
 ---
 
 ## Topics
 
-- Poky and BitBake
-- Recipes (.bb and .bbappend)
-- Metadata and layers
+### Architecture
+
+- Poky
+- BitBake execution model
+- Tasks and task dependencies
+- Shared state cache
+- Build directory structure
+
+### Metadata
+
+- Recipes: .bb and .bbappend
+- Classes and inheritance
+- Variables and overrides
+- Metadata layers
 - Layer priorities
 - local.conf and bblayers.conf
-- Machine and distribution configuration
-- Image generation
-- Kernel recipes, configuration and patches
-- SDK and cross-compilation
-- Package management
+
+### Configuration
+
+- Machine configuration
+- Distribution configuration
+- Image recipes
+- Package groups
+- Package management backends
+
+### Kernel and BSP
+
+- Kernel recipes
+- Kernel configuration fragments
+- Kernel patches
+- BSP layers
+- Device Tree in Yocto
+
+### Development Workflow
+
+- SDK generation
+- devtool workflow
+- Cross-compilation with the SDK
 - Build debugging
-- Custom layers, distributions and images
+- Build performance and sstate reuse
 
 ---
 
@@ -27,7 +55,11 @@ Gain comprehensive competence in yocto as part of the Linux Systems and Kernel D
 
 Examples:
 
-- Build a custom Yocto image for a target architecture, write custom recipes and layers.
+- Build a custom Yocto image for Raspberry Pi 4/5
+- Create a custom layer, distribution and image recipe
+- Modify kernel configuration using a fragment and verify it on the target
+- Write a recipe for your own application and integrate it
+- Generate and use an SDK to cross-compile outside the build system
 
 ---
 

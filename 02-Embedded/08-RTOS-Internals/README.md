@@ -2,28 +2,63 @@
 
 ## Objective
 
-Gain comprehensive competence in rtos internals as part of the Embedded Firmware engineering track.
+Understand how an RTOS actually works by reading its source: scheduling, context switching, synchronisation primitives and their real-time implications.
 
 ---
 
 ## Topics
 
-- FreeRTOS and Zephyr
-- Scheduler architecture
+### Scheduler
+
+- RTOS architecture
 - Preemptive and cooperative scheduling
-- Context switching
-- TCB and task stacks
-- Tick and tickless operation
-- Task priorities
+- Ready lists and priorities
+- Tick-based scheduling
+- Tickless idle
+- Time slicing
+- Real-time scheduling theory
+
+### Tasks and Context
+
+- Task control block
+- Task stacks and sizing
+- Task states and transitions
+- Context switch implementation
+- Idle task
+- Stack overflow detection
+
+### Synchronisation
+
+- Queues
+- Semaphores
+- Mutexes
 - Priority inversion and inheritance
-- Queues, mutexes and semaphores
-- Event groups and task notifications
-- Memory allocation
+- Event groups
+- Task notifications
+- Timeouts and blocking semantics
+
+### Memory and Safety
+
+- RTOS memory allocation schemes
+- Static versus dynamic object creation
 - ISR-safe APIs
-- Deadlocks, races and reentrancy
-- Thread safety and lock-free fundamentals
+- Critical sections in an RTOS
+- Thread safety
+- Lock-free fundamentals
+
+### Scaling and Failure
+
 - SMP fundamentals
-- Real-time scheduling
+- Deadlocks in RTOS designs
+- Race conditions and reentrancy
+- Scheduling latency
+- Debugging RTOS behaviour
+
+### Implementations
+
+- FreeRTOS kernel source
+- Zephyr kernel source
+- Comparison of design choices
 
 ---
 
@@ -31,7 +66,12 @@ Gain comprehensive competence in rtos internals as part of the Embedded Firmware
 
 Examples:
 
-- Implement synchronisation mechanisms, reproduce priority inversion and deadlocks, measure scheduling latency and compare implementations.
+- Trace the FreeRTOS context switch path in source and on hardware
+- Implement a producer-consumer design with queues and measure latency
+- Reproduce priority inversion and resolve it with priority inheritance
+- Construct a deadlock and diagnose it
+- Measure scheduling latency and jitter under load
+- Compare FreeRTOS and Zephyr implementations of the same mechanism
 
 ---
 

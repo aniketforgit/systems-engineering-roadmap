@@ -2,21 +2,51 @@
 
 ## Objective
 
-Gain comprehensive competence in mcu memory architecture as part of the Embedded Firmware engineering track.
+Understand how memory is organised and consumed on an MCU, and how linker sections, allocation choices and DMA constraints determine firmware correctness and footprint.
 
 ---
 
 ## Topics
 
-- Flash, SRAM, ROM and peripheral memory regions
-- Stack and heap
-- Static and dynamic allocation
-- Linker sections and memory layout
+### Memory Regions
+
+- Flash
+- SRAM
+- ROM
+- Peripheral memory regions
+- Memory-mapped I/O
+- Tightly coupled memory where applicable
+
+### Program Memory Layout
+
+- Linker sections
+- .text, .data, .bss and .rodata
+- Memory layout and map files
 - Alignment and padding
+- Section placement
+
+### Runtime Memory
+
+- Stack layout and growth
+- Heap
+- Static allocation
+- Dynamic allocation and its risks
+- Allocator design for constrained systems
+- Memory pools
+
+### Hardware Considerations
+
 - DMA-accessible memory
 - Cache concepts where applicable
-- MPU
-- Stack overflow and memory corruption
+- Cache maintenance for DMA buffers
+- MPU and memory protection
+
+### Failure Modes
+
+- Stack overflow
+- Heap exhaustion and fragmentation
+- Memory corruption
+- Detection techniques
 
 ---
 
@@ -24,7 +54,11 @@ Gain comprehensive competence in mcu memory architecture as part of the Embedded
 
 Examples:
 
-- Inspect map files and .text, .data, .bss; implement a basic allocator; investigate stack overflow and memory corruption; measure memory usage.
+- Inspect the map file and account for every byte of Flash and SRAM used
+- Place a variable in a chosen section and verify it in the map and at runtime
+- Implement a fixed-block memory pool allocator
+- Instrument stack usage and trigger a controlled stack overflow
+- Investigate a deliberately introduced memory corruption
 
 ---
 

@@ -1,4 +1,4 @@
-# Documentation - Linux Systems and Kernel Development
+# Documentation - Linux
 
 Official documentation, specifications and standards. Prefer primary sources.
 

@@ -6,7 +6,7 @@ Embedded
 
 Topic:
 
-Embedded Linux-MCU Integration
+Embedded Linux and MCU Integration
 
 Last Updated:
 
@@ -18,11 +18,13 @@ Not Started
 
 ## Topic Objective
 
-Gain comprehensive competence in embedded linux-mcu integration as part of the Embedded Firmware engineering track.
+Connect the two tracks: design systems where Linux handles general-purpose work and an MCU or coprocessor handles real-time work, with reliable communication between them.
 
 ---
 
 ## Coverage
+
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
 
 ### Covered
 
@@ -31,13 +33,22 @@ Gain comprehensive competence in embedded linux-mcu integration as part of the E
 ### Remaining
 
 - MCU versus application processor roles
-- Linux-to-MCU UART/SPI/I2C communication
-- Shared memory and IPC
-- RPMsg and remoteproc fundamentals
-- Firmware loading and management from Linux
-- Device Tree for connected hardware
-- Linux driver and MCU firmware interaction
 - Partitioning real-time and non-real-time work
+- Latency and determinism requirements
+- System architecture trade-offs
+- Linux-to-MCU UART communication
+- SPI and I2C from Linux
+- Protocol design across the boundary
+- Flow control and error recovery
+- Shared memory and IPC
+- remoteproc fundamentals
+- RPMsg fundamentals
+- Firmware loading and lifecycle management from Linux
+- Coprocessor state and error handling
+- Device Tree for connected hardware
+- Linux driver for an MCU-attached device
+- User-space versus kernel-space handling
+- sysfs and character device interfaces
 
 ---
 

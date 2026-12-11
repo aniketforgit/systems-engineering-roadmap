@@ -24,6 +24,8 @@ Understand exactly how aggregate types are laid out in memory, which determines 
 
 ## Coverage
 
+This list shows what the topic contains. It is not a checklist: a topic can be Completed with items still under Remaining, provided the four stages and the assessment support it.
+
 ### Covered
 
 -

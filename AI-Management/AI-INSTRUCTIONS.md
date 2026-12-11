@@ -81,6 +81,8 @@ A topic is not complete until evidence exists for:
 
 Completion is determined by demonstrated evidence, not by time spent.
 
+The Coverage list in a `Topic-Mastery.md` shows what the topic contains. It is not a checklist. A topic can be Completed with items still under Remaining, provided the four stages and the assessment support it. The assessment is the gate: if a significant area was skipped, scenario-based questions should expose it and the score should reflect that.
+
 ---
 
 # Assessment Rules
